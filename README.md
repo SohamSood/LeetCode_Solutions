@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3904-smallest-stable-index-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3904-smallest-stable-index-ii) |
 | [3977-minimum-time-to-reach-target-with-limited-power](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3977-minimum-time-to-reach-target-with-limited-power) |
+| [3979-maximum-valid-pair-sum](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3979-maximum-valid-pair-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -415,6 +416,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1291-sequential-digits](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1291-sequential-digits) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3979-maximum-valid-pair-sum](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3979-maximum-valid-pair-sum) |
 ## Simulation
 |  |
 | ------- |
