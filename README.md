@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1366-rank-teams-by-votes](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1366-rank-teams-by-votes) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
+| [1476-subrectangle-queries](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1476-subrectangle-queries) |
 | [1514-path-with-maximum-probability](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1514-path-with-maximum-probability) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0037-sudoku-solver) |
 | [0085-maximal-rectangle](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0085-maximal-rectangle) |
 | [1301-number-of-paths-with-max-score](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1301-number-of-paths-with-max-score) |
+| [1476-subrectangle-queries](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1476-subrectangle-queries) |
 | [1591-strange-printer-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1591-strange-printer-ii) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2304-minimum-path-cost-in-a-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2304-minimum-path-cost-in-a-grid) |
@@ -451,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0911-online-election](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0911-online-election) |
 | [1357-apply-discount-every-n-orders](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1357-apply-discount-every-n-orders) |
+| [1476-subrectangle-queries](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1476-subrectangle-queries) |
 | [1483-kth-ancestor-of-a-tree-node](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1483-kth-ancestor-of-a-tree-node) |
 | [1825-finding-mk-average](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1825-finding-mk-average) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
