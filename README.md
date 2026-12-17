@@ -120,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3112-minimum-time-to-visit-disappearing-nodes](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3112-minimum-time-to-visit-disappearing-nodes) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
@@ -632,6 +633,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3218-minimum-cost-for-cutting-cake-i](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3218-minimum-cost-for-cutting-cake-i) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3517-smallest-palindromic-rearrangement-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
@@ -710,6 +712,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2498-frog-jump-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2498-frog-jump-ii) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3218-minimum-cost-for-cutting-cake-i](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3218-minimum-cost-for-cutting-cake-i) |
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
