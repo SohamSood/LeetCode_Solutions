@@ -460,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0020-valid-parentheses) |
 | [0072-edit-distance](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0072-edit-distance) |
 | [0091-decode-ways](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0091-decode-ways) |
+| [0165-compare-version-numbers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0165-compare-version-numbers) |
 | [0516-longest-palindromic-subsequence](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0516-longest-palindromic-subsequence) |
 | [0664-strange-printer](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0664-strange-printer) |
 | [0721-accounts-merge](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0721-accounts-merge) |
@@ -647,6 +648,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0031-next-permutation) |
+| [0165-compare-version-numbers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0165-compare-version-numbers) |
 | [0295-find-median-from-data-stream](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0349-intersection-of-two-arrays](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0763-partition-labels](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0763-partition-labels) |
