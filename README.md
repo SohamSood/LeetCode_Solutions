@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3809-best-reachable-tower](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3809-best-reachable-tower) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3885-design-event-manager](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3885-design-event-manager) |
 | [3904-smallest-stable-index-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3904-smallest-stable-index-ii) |
@@ -461,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3829-design-ride-sharing-system](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3829-design-ride-sharing-system) |
 | [3853-merge-close-characters](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3853-merge-close-characters) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3885-design-event-manager](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3885-design-event-manager) |
 ## String
 |  |
@@ -778,6 +780,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3572-maximize-ysum-by-picking-a-triplet-of-distinct-xvalues) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -808,6 +811,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 ## Trie
 |  |
 | ------- |
