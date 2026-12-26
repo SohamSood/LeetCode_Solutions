@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2672-number-of-adjacent-elements-with-the-same-color](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2672-number-of-adjacent-elements-with-the-same-color) |
 | [2684-maximum-number-of-moves-in-a-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2684-maximum-number-of-moves-in-a-grid) |
+| [2766-relocate-marbles](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2766-relocate-marbles) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2944-minimum-number-of-coins-for-fruits) |
@@ -447,6 +448,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2512-reward-top-k-students](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2512-reward-top-k-students) |
 | [2526-find-consecutive-integers-from-a-data-stream](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2526-find-consecutive-integers-from-a-data-stream) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
+| [2766-relocate-marbles](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2766-relocate-marbles) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3160-find-the-number-of-distinct-colors-among-the-balls) |
@@ -526,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1920-build-array-from-permutation](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1920-build-array-from-permutation) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
+| [2766-relocate-marbles](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2766-relocate-marbles) |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3160-find-the-number-of-distinct-colors-among-the-balls) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Design
@@ -686,6 +689,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2512-reward-top-k-students](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2512-reward-top-k-students) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
+| [2766-relocate-marbles](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2766-relocate-marbles) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
