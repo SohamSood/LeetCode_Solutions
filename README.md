@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2033-minimum-operations-to-make-a-uni-value-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2033-minimum-operations-to-make-a-uni-value-grid) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2165-smallest-value-of-the-rearranged-number) |
+| [2178-maximum-split-of-positive-even-integers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2376-count-special-integers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2376-count-special-integers) |
 | [2442-count-number-of-distinct-integers-after-reverse-operations](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2442-count-number-of-distinct-integers-after-reverse-operations) |
 | [2601-prime-subtraction-operation](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2601-prime-subtraction-operation) |
@@ -798,6 +799,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1717-maximum-score-from-removing-substrings](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
+| [2178-maximum-split-of-positive-even-integers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
 | [2405-optimal-partition-of-string](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2405-optimal-partition-of-string) |
 | [2498-frog-jump-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2498-frog-jump-ii) |
@@ -861,6 +863,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0357-count-numbers-with-unique-digits](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0357-count-numbers-with-unique-digits) |
 | [1239-maximum-length-of-a-concatenated-string-with-unique-characters](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1239-maximum-length-of-a-concatenated-string-with-unique-characters) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
+| [2178-maximum-split-of-positive-even-integers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2698-find-the-punishment-number-of-an-integer](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2698-find-the-punishment-number-of-an-integer) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Number Theory
