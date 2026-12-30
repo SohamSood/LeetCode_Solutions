@@ -506,6 +506,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1366-rank-teams-by-votes](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1366-rank-teams-by-votes) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1657-determine-if-two-strings-are-close](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1657-determine-if-two-strings-are-close) |
+| [1717-maximum-score-from-removing-substrings](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1750-minimum-length-of-string-after-deleting-similar-ends](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1750-minimum-length-of-string-after-deleting-similar-ends) |
 | [1759-count-number-of-homogenous-substrings](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1759-count-number-of-homogenous-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -625,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/SohamSood/LeetCode_Solutions/tree/master/0907-sum-of-subarray-minimums) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
+| [1717-maximum-score-from-removing-substrings](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
@@ -793,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1338-reduce-array-size-to-the-half](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1338-reduce-array-size-to-the-half) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1705-maximum-number-of-eaten-apples](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1705-maximum-number-of-eaten-apples) |
+| [1717-maximum-score-from-removing-substrings](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1717-maximum-score-from-removing-substrings) |
 | [1962-remove-stones-to-minimize-the-total](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1962-remove-stones-to-minimize-the-total) |
 | [2141-maximum-running-time-of-n-computers](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2141-maximum-running-time-of-n-computers) |
 | [2202-maximize-the-topmost-element-after-k-moves](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2202-maximize-the-topmost-element-after-k-moves) |
