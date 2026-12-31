@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3741-minimum-distance-between-three-equal-elements-ii) |
 | [3742-maximum-path-score-in-a-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3742-maximum-path-score-in-a-grid) |
 | [3809-best-reachable-tower](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3809-best-reachable-tower) |
+| [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3818-minimum-prefix-removal-to-make-array-strictly-increasing) |
 | [3868-minimum-cost-to-equalize-arrays-using-swaps](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3868-minimum-cost-to-equalize-arrays-using-swaps) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3885-design-event-manager](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3885-design-event-manager) |
