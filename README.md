@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2766-relocate-marbles](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2766-relocate-marbles) |
 | [2770-maximum-number-of-jumps-to-reach-the-last-index](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2770-maximum-number-of-jumps-to-reach-the-last-index) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
+| [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -811,6 +812,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2498-frog-jump-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2498-frog-jump-ii) |
 | [2530-maximal-score-after-applying-k-operations](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2530-maximal-score-after-applying-k-operations) |
 | [2601-prime-subtraction-operation](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2601-prime-subtraction-operation) |
+| [2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2918-minimum-equal-sum-of-two-arrays-after-replacing-zeros) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3218-minimum-cost-for-cutting-cake-i](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3218-minimum-cost-for-cutting-cake-i) |
