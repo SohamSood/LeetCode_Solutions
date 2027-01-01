@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2944-minimum-number-of-coins-for-fruits](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2944-minimum-number-of-coins-for-fruits) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3026-maximum-good-subarray-sum](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3026-maximum-good-subarray-sum) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3075-maximize-happiness-of-selected-children) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
@@ -478,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2766-relocate-marbles](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2766-relocate-marbles) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2956-find-common-elements-between-two-arrays) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
+| [3026-maximum-good-subarray-sum](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3026-maximum-good-subarray-sum) |
 | [3160-find-the-number-of-distinct-colors-among-the-balls](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3160-find-the-number-of-distinct-colors-among-the-balls) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3378-count-connected-components-in-lcm-graph](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3378-count-connected-components-in-lcm-graph) |
@@ -831,6 +833,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/SohamSood/LeetCode_Solutions/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2428-maximum-sum-of-an-hourglass](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2428-maximum-sum-of-an-hourglass) |
 | [2909-minimum-sum-of-mountain-triplets-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/2909-minimum-sum-of-mountain-triplets-ii) |
+| [3026-maximum-good-subarray-sum](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3026-maximum-good-subarray-sum) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3904-smallest-stable-index-ii](https://github.com/SohamSood/LeetCode_Solutions/tree/master/3904-smallest-stable-index-ii) |
 ## Bracket Sequences
